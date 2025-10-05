@@ -1,0 +1,185 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    overflow: hidden;
+}
+.container{
+    font-size: 10px;
+    width: 40em;
+    height: 40em;
+    position: relative;
+}
+.sun{
+    position: absolute;
+    top: 15em;
+    left: 15em;
+    width: 10em;
+    height: 10em;
+    background-color: goldenrod;
+    border-radius: 50%;
+    box-shadow: 0 0 3em white;
+}
+.earth,.moon{
+    position: absolute;
+    border-style: solid;
+    border-color: white
+    transparent
+    transparent
+    transparent;
+    border-width: 0.1em 0.1em 0 0;
+    border-radius: 50%;
+}
+.earth{
+    top: 5em;
+    left: 5em;
+    width: 30em;
+    height: 30em;
+    animation: orbit 36.5s linear infinite;
+}
+
+
+
+/*.mercury{
+    top: 1.5em;
+    left: 1.5em;
+    width: 10em;
+    height: 10em;
+    animation: orbit 36.5s linear infinite;
+}
+.venus{
+    top: 3.5em;
+    left: 3.5em;
+    width: 20em;
+    height: 20em;
+    animation: orbit 36.5s linear infinite;
+}
+.mars{
+    top: 6.5em;
+    left: 6.5em;
+    width: 40em;
+    height: 40em;
+    animation: orbit 36.5s linear infinite;
+}
+.jupiter{
+    top: 7.5em;
+    left: 7.5em;
+    width: 50em;
+    height: 50em;
+    animation: orbit 36.5s linear infinite;
+}
+.saturn{
+    top: 8em;
+    left: 8em;
+    width: 60em;
+    height: 60em;
+    animation: orbit 36.5s linear infinite;
+}
+.uranus{
+    top: 9.5em;
+    left: 9.5em;
+    width: 70em;
+    height: 70em;
+    animation: orbit 36.5s linear infinite;
+}
+.neptune{
+    top: 11em;
+    left: 11em;
+    width: 80em;
+    height: 80em;
+    animation: orbit 36.5s linear infinite;
+}*/
+
+
+
+
+.moon{
+    top: 0;
+    right: 0;
+    width: 8em;
+    height: 8em;
+    animation: orbit 2.7s linear infinite;
+}
+.earth::before,
+.moon::before{
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+}
+.earth::before{
+    top: 2.8em;
+    right: 2.8em;
+    width: 3em;
+    height: 3em;
+    background-color: blue;
+}
+
+
+
+/*.mercury::before{
+    top: 1em;
+    right: 1em;
+    width: 3em;
+    height: 3em;
+    background-color: aqua;
+}
+.venus::before{
+    top: 2em;
+    right: 2em;
+    width: 3em;
+    height: 3em;
+    background-color: orange;
+}
+.mars::before{
+    top: 4em;
+    right: 4em;
+    width: 3em;
+    height: 3em;
+    background-color: palegreen;
+}
+.jupiter::before{
+    top: 5em;
+    right: 5em;
+    width: 3em;
+    height: 3em;
+    background-color: purple;
+}
+.saturn::before{
+    top: 6em;
+    right: 6em;
+    width: 3em;
+    height: 3em;
+    background-color: palevioletred;
+}
+.uranus::before{
+    top: 7em;
+    right: 7em;
+    width: 3em;
+    height: 3em;
+    background-color: brown;
+}
+.neptune::before{
+    top: 8em;
+    right: 8em;
+    width: 3em;
+    height: 3em;
+    background-color: goldenrod;
+}*/
+
+
+
+.moon::before{
+    top: 0.8em;
+    right: 0.2em;
+    width: 1.2em;
+    height: 1.2em;
+    background-color: silver;
+}
+@keyframes orbit{
+    to{
+        transform: rotate(360deg);
+    }
+} 
